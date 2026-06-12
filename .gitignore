@@ -1,0 +1,11 @@
+# State files — contain sensitive AWS resource info
+*.tfstate
+*.tfstate.backup
+
+# Terraform working directory
+.terraform/
+.terraform.lock.hcl
+
+# Variable files that may contain secrets
+terraform.tfvars
+*.tfvars
